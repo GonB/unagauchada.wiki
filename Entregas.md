@@ -7,5 +7,4 @@
 # Entrega 2
 
 [Modelo ER](https://drive.google.com/open?id=0B_egC54BUXVnZFJPY3hLZFVUNGM)
-
 [Historias de Usuario] (https://www.pivotaltracker.com/n/projects/1997493)
