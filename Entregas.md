@@ -12,3 +12,8 @@
 [Modelo ER](https://drive.google.com/open?id=0B_egC54BUXVnZFJPY3hLZFVUNGM)
 
 [Historias de Usuario](https://www.pivotaltracker.com/n/projects/1997493)
+
+# Entrega 3
+[Plan De Gestión de Proyecto](https://drive.google.com/open?id=0B_egC54BUXVnSUdCRGVkd01pWGM)
+
+[Anexo de Tratamiento de Riesgos](https://drive.google.com/open?id=0B_egC54BUXVnR0tvZ2pKcmo3bFk)
